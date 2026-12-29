@@ -163,8 +163,8 @@ jobs:
         run: |
           git -C device/drivers/ShengUfs apply "$GITHUB_WORKSPACE/device/.github/patches/shengufs-unixnu-root-partition.patch"
           grep -q 'static const char wanted\[\] = "unixnu";' device/drivers/ShengUfs/RootLayout.h
-          grep -q '"first_lba" = 30452480' device/board.toml
-          grep -q '"data_gib" = 104' device/board.toml
+          grep -q '"first_lba" = 50375424' device/board.toml
+          grep -q '"data_gib" = 32' device/board.toml
       - uses: actions/setup-python@v5
         with:
           python-version: '3.14'
